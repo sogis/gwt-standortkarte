@@ -252,7 +252,7 @@
 							https://repo.spring.io/milestone/org/springframework/experimental/spring-graalvm-native-docs/0.8.5/spring-graalvm-native-docs-0.8.5.zip!/reference/index.html#options -->
 						<groupId>org.graalvm.nativeimage</groupId>
 						<artifactId>native-image-maven-plugin</artifactId>
-						<version>20.3.0</version>
+						<version>21.2.0</version>
 						<configuration>
 							<mainClass>ch.so.agi.standortkarte.Application</mainClass>
 							<buildArgs>-Dspring.native.remove-yaml-support=false
