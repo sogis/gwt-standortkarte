@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: docker      # Base Image im Dockerfile
+    directory: "/"
+    schedule: { interval: daily, time: "06:00", timezone: "Europe/Zurich" }
+    labels: [base-image]
+
+  - package-ecosystem: maven
+    directory: "/"
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: "Europe/Zurich" }
+    groups:
+      minor-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: weekly }
